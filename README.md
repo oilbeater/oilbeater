@@ -14,10 +14,10 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#7109](https://github.com/kubeovn/kube-ovn/pull/7109) in [kubeovn/kube-ovn](https://github.com/kubeovn/kube-ovn)
-2. 🎉 Merged PR [#7108](https://github.com/kubeovn/kube-ovn/pull/7108) in [kubeovn/kube-ovn](https://github.com/kubeovn/kube-ovn)
-3. ℹ️ Labeled issue [#72](https://github.com/oilbeater/oilbeater.github.com/issues/72) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
-4. ℹ️ Labeled issue [#72](https://github.com/oilbeater/oilbeater.github.com/issues/72) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
+1. 🗣 Commented on [#1](https://github.com/oilbeater/Megatron-LM/pull/1#issuecomment-6819792205) in [oilbeater/Megatron-LM](https://github.com/oilbeater/Megatron-LM)
+2. ❌ Closed PR [#1](https://github.com/oilbeater/Megatron-LM/pull/1) in [oilbeater/Megatron-LM](https://github.com/oilbeater/Megatron-LM)
+3. 💪 Opened PR [#9383](https://github.com/NVIDIA/Megatron-LM/pull/9383) in [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)
+4. 💪 Opened PR [#1](https://github.com/oilbeater/Megatron-LM/pull/1) in [oilbeater/Megatron-LM](https://github.com/oilbeater/Megatron-LM)
 5. ❗ Opened issue [#72](https://github.com/oilbeater/oilbeater.github.com/issues/72) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
 <!--END_SECTION:activity-->
 
