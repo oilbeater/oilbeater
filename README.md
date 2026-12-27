@@ -14,11 +14,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
-2. ℹ️ Labeled issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
-3. ❗ Opened issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
-4. 💪 Opened PR [#1](https://github.com/oilbeater/Megatron-LM/pull/1) in [oilbeater/Megatron-LM](https://github.com/oilbeater/Megatron-LM)
-5. ❗ Opened issue [#72](https://github.com/oilbeater/oilbeater.github.com/issues/72) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
+1. 💪 Opened PR [#3](https://github.com/romejiang/paseo-tray/pull/3) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
+2. ❗ Opened issue [#2](https://github.com/romejiang/paseo-tray/issues/2) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
+3. ℹ️ Labeled issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
+4. ℹ️ Labeled issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
+5. ❗ Opened issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
 <!--END_SECTION:activity-->
 
 <h3 align="left">Connect with me:</h3>
