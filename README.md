@@ -14,11 +14,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#13836](https://github.com/earendil-works/pi/issues/13836#issuecomment-8191871697) in [earendil-works/pi](https://github.com/earendil-works/pi)
-2. ❗ Opened issue [#13836](https://github.com/earendil-works/pi/issues/13836) in [earendil-works/pi](https://github.com/earendil-works/pi)
-3. 💪 Opened PR [#3](https://github.com/romejiang/paseo-tray/pull/3) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
-4. ❗ Opened issue [#2](https://github.com/romejiang/paseo-tray/issues/2) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
-5. ℹ️ Labeled issue [#73](https://github.com/oilbeater/oilbeater.github.com/issues/73) in [oilbeater/oilbeater.github.com](https://github.com/oilbeater/oilbeater.github.com)
+1. 🚀 Published release [v0.1.1](https://github.com/oilbeater/pi-rich/releases/tag/v0.1.1) in [oilbeater/pi-rich](https://github.com/oilbeater/pi-rich)
+2. 🗣 Commented on [#13836](https://github.com/earendil-works/pi/issues/13836#issuecomment-8191871697) in [earendil-works/pi](https://github.com/earendil-works/pi)
+3. ❗ Opened issue [#13836](https://github.com/earendil-works/pi/issues/13836) in [earendil-works/pi](https://github.com/earendil-works/pi)
+4. 💪 Opened PR [#3](https://github.com/romejiang/paseo-tray/pull/3) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
+5. ❗ Opened issue [#2](https://github.com/romejiang/paseo-tray/issues/2) in [romejiang/paseo-tray](https://github.com/romejiang/paseo-tray)
 <!--END_SECTION:activity-->
 
 <h3 align="left">Connect with me:</h3>
